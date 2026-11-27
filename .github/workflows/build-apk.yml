@@ -28,7 +28,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p project
-          unzip -q APEX_AI_SOURCE.zip -d project
+          unzip -q APEX_AI_SOURCE_FIXED.zip -d project
 
       - name: Build debug APK
         run: gradle --no-daemon -p project assembleDebug
